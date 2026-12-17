@@ -1,44 +1,38 @@
 +++
-title = '服务条款 / Terms of Service'
+title = '个人 API 自动化工具 / Personal API Automation Tool'
 date = 2026-12-17T22:00:00+08:00
 draft = false
-description = 'Terms of Service of Personal API Automation Tool.'
+description = 'Home page of Personal API Automation Tool, a personal utility powered by Google APIs.'
 +++
 
+A lightweight personal automation tool that connects to Google APIs to simplify everyday tasks.
+一个连接 Google API、用于简化日常任务的个人自动化工具。
+
+## About this app / 关于本应用
+
+**English**
+
+Personal API Automation Tool is a private, self-use utility developed by an individual developer. It uses Google Sign-In (OAuth 2.0) to securely authorize access to the Google APIs needed for automation, such as reading or sending email and managing calendar events. The app is intended solely for personal productivity and is not a commercial product.
+
+**中文**
+
+个人 API 自动化工具是由个人开发者维护的私有自用工具。它通过 Google 登录（OAuth 2.0）安全地授权访问自动化所需的 Google API（例如读取或发送邮件、管理日历事件等）。本应用仅用于提升个人工作效率，并非商业产品。
+
+## What Google data we access / 我们访问的 Google 数据
+
+- **English**: The app only requests the minimum scopes required for its features (for example, profile basics such as name and email address, and only the specific API permissions you explicitly grant). We do not request restricted scopes and do not sell or share your data.
+- **中文**: 本应用仅申请实现功能所必需的最小权限范围（例如姓名、邮箱等基本资料，以及你明确授予的特定 API 权限）。我们不申请受限范围，也不会出售或分享你的数据。
+
+## Links / 相关链接
+
+- Privacy Policy / 隐私政策: [https://blog.jiasiyi.top/privacy/](https://blog.jiasiyi.top/privacy/)
+- Terms of Service / 服务条款: [https://blog.jiasiyi.top/terms/](https://blog.jiasiyi.top/terms/)
+
+## Contact / 联系方式
+
+- Developer / 开发者: [niudongjun](https://github.com/niudongjun)
+- Project home / 项目主页: https://github.com/niudongjun
+
+---
+
 _Last updated / 最后更新: 2026-12-17_
-
-## 1. Acceptance / 接受条款
-
-**English**: By using Personal API Automation Tool ("the app"), you agree to these terms. The app is a personal, self-use project provided free of charge.
-
-**中文**: 使用个人 API 自动化工具（以下简称"本应用"）即表示你同意本条款。本应用为免费提供的个人自用项目。
-
-## 2. Use of the app / 应用的使用
-
-**English**: You may use the app only for lawful, personal purposes. You are responsible for complying with the Google API Services User Data Policy and any applicable terms of the Google services you connect.
-
-**中文**: 你仅可将本应用用于合法的个人用途。你有责任遵守《Google API 服务用户数据政策》以及你所连接的 Google 服务的相关条款。
-
-## 3. No warranty / 免责声明
-
-**English**: The app is provided "as is", without warranty of any kind. The developer makes no guarantees about availability, reliability, or fitness for a particular purpose.
-
-**中文**: 本应用按"现状"提供，不提供任何形式的保证。开发者不对可用性、可靠性或特定用途的适用性作出任何承诺。
-
-## 4. Limitation of liability / 责任限制
-
-**English**: The developer is not liable for any damages arising from the use or inability to use the app.
-
-**中文**: 对于因使用或无法使用本应用而产生的任何损失，开发者不承担责任。
-
-## 5. Changes / 变更
-
-**English**: These terms may be updated from time to time. The current version is always available at this page.
-
-**中文**: 本条款可能会不时更新。当前版本始终在本页面提供。
-
-## 6. Contact / 联系方式
-
-**English**: Questions about these terms can be directed to the developer via [GitHub](https://github.com/niudongjun).
-
-**中文**: 如对本条款有疑问，可通过 [GitHub](https://github.com/niudongjun) 联系开发者。
